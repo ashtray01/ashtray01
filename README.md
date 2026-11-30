@@ -25,6 +25,7 @@
 
 | Project                                                                 | Что это                                                                                                         | Stack                              |
 | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| **[AshTik Manager](https://github.com/ashtray01/ashtik-manager)**       | Self-hosted панель для парка MikroTik RouterOS: мониторинг, бэкапы конфигураций, diff и обновления              | `Go` `Vue` `SQLite` `MikroTik`     |
 | **[AshProxy](https://github.com/ashtray01/ashproxy)**                   | Прокси для Windows: оболочка на Wails и встроенное ядро 3proxy — HTTP/SOCKS5, подсети, пароль, статистика       | `Go` `Wails` `3proxy` `Windows`    |
 | **[GridCraft Android](https://github.com/ashtray01/gridcraft-android)** | Неофициальный Android-порт GridCraft: shell-крейт, патч к upstream и подписанный APK arm64-v8a                  | `Rust` `Android` `egui`            |
 | **[WordCraft Android](https://github.com/ashtray01/wordcraft-android)** | Неофициальный Android-порт WordCraft: shell-крейт, патч к upstream и подписанный APK arm64-v8a                  | `Rust` `Android` `egui`            |
@@ -119,6 +120,18 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ashtray01/pwdg">
         <img src="https://raw.githubusercontent.com/ashtray01/pwdg/main/scr/5.11.png" width="100%" alt="pwdg">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ashtray01/ashtik-manager">
+        <img src="https://raw.githubusercontent.com/ashtray01/ashtik-manager/main/images/01-dashboard.png" width="100%" alt="AshTik Manager">
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ashtray01/vdnldr">
+        <img src="https://raw.githubusercontent.com/ashtray01/vdnldr/main/scr/scr002.png" width="100%" alt="vdnldr">
       </a>
     </td>
   </tr>
